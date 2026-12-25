@@ -158,3 +158,11 @@ The server runs at `mcp.generated.photos`. The Generated Photos terms and privac
 ## Credits
 
 © Generated Media, Inc. Terms, privacy and support links are on [generated.photos](https://generated.photos).
+
+## License
+
+Apache-2.0 — see [LICENSE](LICENSE).
+
+The license covers only the files in this repository. The server at `mcp.generated.photos`, the API, the
+service and the images remain under the
+[Generated Photos terms](https://generated.photos/terms-and-conditions). This license does not license any image.
